@@ -1,0 +1,118 @@
+{
+  "monsters": [
+    {
+      "name": "Crater Sprite",
+      "floor": 1,
+      "hp": 40,
+      "atk": 8,
+      "defense": 2,
+      "speed": 120,
+      "exp": 20,
+      "catchable": true,
+      "drops": ["Moon Dust", "Crystal Shard"],
+      "description": "A small creature born from lunar radiation. Fast but fragile."
+    },
+    {
+      "name": "Moon Slug",
+      "floor": 1,
+      "hp": 60,
+      "atk": 5,
+      "defense": 5,
+      "speed": 60,
+      "exp": 15,
+      "catchable": true,
+      "drops": ["Slime Gel", "Moon Dust"],
+      "description": "Slow and slimy, but tough to crack."
+    },
+    {
+      "name": "Crystal Golem",
+      "floor": 1,
+      "hp": 300,
+      "atk": 20,
+      "defense": 15,
+      "speed": 40,
+      "exp": 150,
+      "catchable": false,
+      "drops": ["Golem Core", "Crystal Shard", "Iron Shard"],
+      "description": "Floor 1 Boss. A towering giant of moon crystals. Stomps the ground to fracture the floor."
+    },
+    {
+      "name": "Frost Wolf",
+      "floor": 2,
+      "hp": 80,
+      "atk": 15,
+      "defense": 6,
+      "speed": 150,
+      "exp": 40,
+      "catchable": true,
+      "drops": ["Frost Fang", "Ice Crystal"],
+      "description": "A wolf evolved in the frozen darkness of the moon's poles."
+    },
+    {
+      "name": "Ice Phantom",
+      "floor": 2,
+      "hp": 50,
+      "atk": 18,
+      "defense": 3,
+      "speed": 180,
+      "exp": 45,
+      "catchable": true,
+      "drops": ["Phantom Essence", "Ice Crystal"],
+      "description": "A ghostly apparition that phases through terrain."
+    },
+    {
+      "name": "Blizzard Titan",
+      "floor": 2,
+      "hp": 500,
+      "atk": 30,
+      "defense": 20,
+      "speed": 30,
+      "exp": 300,
+      "catchable": false,
+      "drops": ["Titan Core", "Blizzard Essence", "Rare Crystal"],
+      "description": "Floor 2 Boss. A colossal ice giant that summons blizzards."
+    },
+    {
+      "name": "Magma Crab",
+      "floor": 3,
+      "hp": 100,
+      "atk": 20,
+      "defense": 12,
+      "speed": 80,
+      "exp": 60,
+      "catchable": true,
+      "drops": ["Magma Shell", "Ember Stone"],
+      "description": "A crab hardened by molten moon rock."
+    },
+    {
+      "name": "Ember Drake",
+      "floor": 3,
+      "hp": 90,
+      "atk": 25,
+      "defense": 8,
+      "speed": 130,
+      "exp": 70,
+      "catchable": true,
+      "drops": ["Drake Scale", "Ember Stone"],
+      "description": "A small fire-breathing drake living near the moon's molten core."
+    },
+    {
+      "name": "Void Serpent",
+      "floor": 3,
+      "hp": 800,
+      "atk": 45,
+      "defense": 25,
+      "speed": 100,
+      "exp": 600,
+      "catchable": false,
+      "drops": ["Void Core", "Serpent Scale", "Dark Crystal"],
+      "description": "Final Boss. An ancient cosmic serpent that emerged from the moon's void. Changes phase at 50% HP — unleashes dark energy AOE bursts."
+    }
+  ],
+  "breed_table": [
+    {"parents": ["Crater Sprite", "Moon Slug"],   "offspring": "Lunar Wisp"},
+    {"parents": ["Frost Wolf",    "Ice Phantom"],  "offspring": "Glacial Hound"},
+    {"parents": ["Magma Crab",    "Ember Drake"],  "offspring": "Inferno Titan"},
+    {"parents": ["Crater Sprite", "Frost Wolf"],   "offspring": "Storm Sprite"}
+  ]
+}
